@@ -1,0 +1,7 @@
+{
+  "name": "Synthetix",
+  "integrations": {
+    "capacitor": {}
+  },
+  "type": "angular"
+}
