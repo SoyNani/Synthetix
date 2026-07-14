@@ -20,4 +20,6 @@ export class AppComponent {
     this.count++;
   }
 
+  boolean: boolean = false;
+
 }

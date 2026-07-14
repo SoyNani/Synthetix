@@ -1,4 +1,4 @@
-import { Component, OnInit } from '@angular/core';
+import { Component, OnInit, OnChanges, Input, SimpleChanges } from '@angular/core';
 
 @Component({
   selector: 'app-component-custom',
@@ -6,10 +6,26 @@ import { Component, OnInit } from '@angular/core';
   styleUrls: ['./component-custom.component.scss'],
   
 })
-export class ComponentCustomComponent  implements OnInit {
+export class ComponentCustomComponent  implements OnInit, OnChanges {
 
-  constructor() { }
+  @Input() variable! : boolean
 
-  ngOnInit() {}
+  constructor() {
+    console.log("desde el constructor")
+   }
+
+  ngOnInit() {
+    console.log("desde onIniti")
+  }
+
+  ngOnChanges(changes: SimpleChanges): void {
+    if(changes['variable']){
+      console.log("Valor: ", changes['variable'].currentValue)
+    }
+  }
+
+  ngOnDestroy(): void{
+    console.log("Evento de destrucción")
+  }
 
 }
