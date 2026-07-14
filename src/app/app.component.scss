@@ -117,3 +117,31 @@ ion-note {
 ion-item.selected {
   --color: var(--ion-color-primary);
 }
+
+.button-floating{
+  position: absolute;
+  right: 20px;
+  bottom: 20px;
+}
+
+.button-default{
+  --color: white;
+  z-index: 999;
+  height: 40px;
+  width: auto;
+  position: absolute;
+  left: 20px;
+  bottom: 20px;
+}
+
+// .button-default::part(native){
+//   background: purple;
+// }
+
+.counter{
+  color: white;
+  font-size: 20px;
+  z-index: 9999;
+  position: absolute;
+  bottom: 150px;
+}
